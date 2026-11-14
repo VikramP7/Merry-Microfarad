@@ -55,7 +55,7 @@ where $C\,\Delta V$ is the charge released per flash, $I_{sc}$ is the solar stri
 | Comparator | Analog Devices / [Maxim **MAX9117**](https://www.digikey.ca/en/products/detail/analog-devices-inc-maxim-integrated/MAX9117EXK-T/1498181) | 1 | 600 nA, internal 1.252 V reference, push-pull out, works from 1.6 V |
 | Comparator (low-Iq option) | TI **TLV3691** | 1 | 75 nA typ, 0.9–6.5 V, needs an external reference |
 | Counter | [**74HC4017**](https://www.digikey.ca/en/products/detail/nexperia-usa-inc/74HC4017D-Q100J/4475730) (or CD4017B) | 1 | 10 decoded outputs, one per LED |
-| Switches | Toshiba **SSM3K56FS,LF** (SOT-416 / SC-75) | 11 | 1 dump + 10 LED select. $V_{GS(th)}$ 0.4–1.0 V, $R_{DS(on)}$ rated down to 1.5 V gate drive. Alt: Diodes **DMG1012T-7** |
+| Switches | [Toshiba **SSM3K56FS,LF**](https://www.digikey.ca/en/products/detail/toshiba-semiconductor-and-storage/SSM3K56FS-LF/3863603) (SOT-416 / SC-75) | 11 | 1 dump + 10 LED select. $V_{GS(th)}$ 0.4–1.0 V, $R_{DS(on)}$ rated down to 1.5 V gate drive. Alt: Diodes **DMG1012T-7** |
 | LEDs | SunLED **XZCDGK53W-1VF** (0603, green InGaN, 130°) | 10 | Rated at 2 mA. See [LEDs](#leds) for alternates |
 | Hysteresis network | 14 MΩ / 10 MΩ / 66 MΩ (2 × 33 MΩ) | 1 set | ~100 nA total, see [Comparator](#comparator-and-discharge-mosfet) |
 | Dev interface (ornament) | Samtec **FTSH-106-02-L-DH** (2 × 6, 1.27 mm, right-angle male) | 1 | On the bottom edge. Left unpopulated on "gift" ornaments |
