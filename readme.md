@@ -12,6 +12,7 @@ A Christmas ornament powered by Christmas spirit and photons. By harvesting ener
 [Project Overview](#project-overview) ·
 [TWNKL-100µ Board](#twnkl-100µ-board) ·
 [Custom Dev Board (TWNKL-DEV)](#custom-dev-board-twnkl-dev) ·
+[Future Ideas](#future-ideas) ·
 [Test Plan](#test-plan) ·
 [References](#references)
 
@@ -49,15 +50,16 @@ where $C\,\Delta V$ is the charge released per flash, $I_{sc}$ is the solar stri
 
 | Function | Part | Qty | Notes |
 |---|---|---|---|
-| Solar cells | [ANYSOLAR **KXOB25-05X3F-TR**](https://www.digikey.ca/en/products/detail/anysolar-ltd/KXOB25-05X3F-TR/9990478) | 4 (8 for two-faced option) | 23 × 8 mm SMD, 3 cells inside, 2.07 V / 19.5 mA at 1 sun |
+| Solar cells | [ANYSOLAR **KXOB25-05X3F-TR**](https://www.digikey.ca/en/products/detail/anysolar-ltd/KXOB25-05X3F-TR/9990478) | 4 (front face only) | 23 × 8 mm SMD, 3 cells inside, 2.07 V / 19.5 mA at 1 sun |
 | Storage | 100 µF X5R/X7R MLCC, ≥6.3 V | 2–3 in parallel | Buy for the *effective* capacitance at 3 V (DC-bias derating) |
 | Comparator | Analog Devices / [Maxim **MAX9117**](https://www.digikey.ca/en/products/detail/analog-devices-inc-maxim-integrated/MAX9117EXK-T/1498181) | 1 | 600 nA, internal 1.252 V reference, push-pull out, works from 1.6 V |
 | Comparator (low-Iq option) | TI **TLV3691** | 1 | 75 nA typ, 0.9–6.5 V, needs an external reference |
 | Counter | [**74HC4017**](https://www.digikey.ca/en/products/detail/nexperia-usa-inc/74HC4017D-Q100J/4475730) (or CD4017B) | 1 | 10 decoded outputs, one per LED |
-| Switches | Low-threshold N-MOSFETs, $V_{GS(th)} \lesssim 1\ \text{V}$ | 11 | 1 dump + 10 LED select |
-| LEDs | Green InGaN, high efficiency at low current | 10 | See [LEDs](#leds) |
+| Switches | Toshiba **SSM3K56FS,LF** (SOT-416 / SC-75) | 11 | 1 dump + 10 LED select. $V_{GS(th)}$ 0.4–1.0 V, $R_{DS(on)}$ rated down to 1.5 V gate drive. Alt: Diodes **DMG1012T-7** |
+| LEDs | SunLED **XZCDGK53W-1VF** (0603, green InGaN, 130°) | 10 | Rated at 2 mA. See [LEDs](#leds) for alternates |
 | Hysteresis network | 14 MΩ / 10 MΩ / 66 MΩ (2 × 33 MΩ) | 1 set | ~100 nA total, see [Comparator](#comparator-and-discharge-mosfet) |
-| Dev interface | 2 × 6, 1.27 mm keyed/shrouded header | 1 per board | Can be left unpopulated on "gift" ornaments |
+| Dev interface (ornament) | Samtec **FTSH-106-02-L-DH** (2 × 6, 1.27 mm, right-angle male) | 1 | On the bottom edge. Left unpopulated on "gift" ornaments |
+| Dev interface (dev board) | Samtec **FLE-106** series (2 × 6, 1.27 mm vertical socket) | 1 | Mates directly with the FTSH -02 post length; no cable |
 | Dev MCU | ST **STM32G431KBT6** (LQFP32) | 1 (dev board) | USB device + USB DFU bootloader, 12-bit ADCs, DAC, on-chip op-amps |
 
 ### Structure and shape
@@ -65,7 +67,7 @@ where $C\,\Delta V$ is the charge released per flash, $I_{sc}$ is the solar stri
 * **Form factor:** round, ~70 mm diameter, 1.0–1.6 mm FR-4 with a hanging hole at the top. A star outline also works if the four 23 × 8 mm cells sit on the points.
 * **Front face:** the four solar cells arranged as a square "frame" (each cell one side of a ~50 mm square), with the 10 LEDs on a ring around the outside edge.
 * **Back face:** comparator, counter, MOSFETs, capacitor bank and the dev interface pads, plus silkscreen art.
-* **Shading:** the four cells are **in series**, so the string current equals the current of the **least-lit cell**. An ornament on a tree rotates and gets shaded by branches. The baseline puts all four cells on the face that will point into the room. The [two-faced option](#two-faced-option) puts a second string on the back.
+* **Shading:** the four cells are **in series**, so the string current equals the current of the **least-lit cell**. An ornament on a tree rotates and gets shaded by branches. **Rev A is a one-face design:** all four cells are on the face that points into the room. A second string on the back is a possible future revision (see [Future ideas](#future-ideas)).
 * **Finish:** black solder mask with white silkscreen looks good, but keep mask and silkscreen *off* the cell windows. Wash off flux thoroughly, because the comparator divider runs at tens of MΩ.
 
 ### Dev board vs real board
@@ -75,7 +77,7 @@ where $C\,\Delta V$ is the charge released per flash, $I_{sc}$ is the solar stri
 | Power | Solar only | USB-C |
 | Job | Be the product | Measure, characterise and tune the ornament |
 | MCU | None | STM32G431KBT6 |
-| Talks to the other board through | 2 × 6, 1.27 mm header + solder jumpers | Matching header + short IDC ribbon cable |
+| Talks to the other board through | 2 × 6, 1.27 mm right-angle male header + solder jumpers | 2 × 6, 1.27 mm vertical socket (the ornament plugs straight in) |
 | Stays on the tree? | Yes | No |
 
 The rule that drives every interface decision: **the dev board must be able to observe the ornament without loading it.** At these currents (a few µA in, under 1 µA standby), one unpowered MCU pin or a careless 1 MΩ divider would swamp the circuit being measured.
@@ -93,7 +95,7 @@ Merry-Microfarad/
 └── (optional) Merry-Microfarad.PrjMbd   multi-board project, only if wanted later
 ```
 
-* **One ornament schematic, several board shapes.** As long as the circuit is the same, keep one ornament project and add a PcbDoc per outline. Use Altium **variants** for populate/DNP differences (MAX9117 vs TLV3691, back-face string, header fitted or not). Split into separate projects only once the schematics actually differ.
+* **One ornament schematic, several board shapes.** As long as the circuit is the same, keep one ornament project and add a PcbDoc per outline. Use Altium **variants** for populate/DNP differences (MAX9117 vs TLV3691, header fitted or not). Split into separate projects only once the schematics actually differ.
 * **The multi-board project is optional.** Its value here is checking that the 2 × 6 header pinout matches between TWNKL-DEV and each ornament. It just references the existing `.PrjPcb` files, so it can be added at any time without restructuring. Give the header components a `System = Connector` parameter in the library now so that option stays open.
 
 
@@ -181,16 +183,6 @@ At night the bank slowly leaks back through the cells: 12 cells share 3.3 V, abo
 
 Solder jumpers on the ornament allow **4s** (default), **3s** and **2s2p** so the dev board can compare arrangements (see [Dev board interface](#dev-board-interface)).
 
-#### Two-faced option
-
-Ornaments spin. Option: a second 4-cell string on the back face, with each string fed through its own low-leakage diode (BAS116-class) into the bank:
-
-$$
-I_{charge} = \max(I_{sc,front},\ I_{sc,back}) \quad \text{(roughly; the brighter face wins)}
-$$
-
-The ~0.3–0.5 V diode drop at µA levels costs nothing here, because $V_{oc,string}$ has more than 1.5 V of headroom over $V_{hi}$. Footprints for this go on Rev A. Populate based on dev-board results.
-
 #### Soldering the cells
 
 * The datasheet allows hand soldering **below 260 °C for 2 s**. It recommends a low-temperature alloy such as **Sn42/Bi58** for reflow (≈220 °C peak profile).
@@ -204,15 +196,22 @@ The ~0.3–0.5 V diode drop at µA levels costs nothing here, because $V_{oc,str
 
 **Green InGaN** (≈520–530 nm). Low-power InGaN greens peak in efficiency around **1–4 mA**, and many are bright enough as indicators below **0.5 mA**. Green also sits near the peak of the eye's photopic sensitivity. Red AlInGaP parts have a lower forward voltage (good: a bigger usable capacitor window) but need far more current to look equally bright at these levels.
 
-Planning forward voltage: $V_f \approx 2.5\text{–}2.7\ \text{V}$ at 1–5 mA.
+Planning forward voltage: $V_f \approx 2.65\ \text{V}$ typ at 2 mA (up to 3.0 V max for some parts), and higher during the ~6 mA flash peak.
 
-#### Candidates (to be tested on TWNKL-DEV)
+#### Selected parts
 
-| Part | Package | Why |
-|---|---|---|
-| Cree C5SMF-GJE-CX14Q7T2 | 5 mm through-hole | Measured bright at ~0.2 mA by D. Klipstein |
-| Nichia NSPG520AS | 4.8 mm "straw hat", wide angle | Useful at ~0.3–0.4 mA per Klipstein |
-| SMD InGaN green, 0603/0805 | SMD | *TBD:* pick 3–4 parts with the highest mcd/mA at ≤ 2 mA and compare on the dev board |
+All of these are 0603 InGaN greens whose brightness is **specified at 2 mA**, i.e. built for exactly this current range.
+
+| Part | Lens / angle | $I_v$ at 2 mA | Role |
+|---|---|---|---|
+| **SunLED XZCDGK53W-1VF** | Flat, 130° | 50 min / 98 typ mcd | **Baseline.** The wide angle suits an ornament seen from every side |
+| SunLED XZCDGK53W-8VF | Dome, 60° | 250 min / 417 typ mcd | Much brighter head-on, narrower. Good where the ornament faces the viewer |
+| Kingbright KPT-1608LVZGCK | Flat, 130° | 50 min / 100 typ mcd | Second source for the baseline. $V_f$ 2.65 V typ, 3.0 V max |
+| Kingbright KPTD-1608LVZGCK | Dome, 60° | ~220 mcd | Second source for the dome option |
+
+> A narrow dome concentrates the same light into a smaller cone, so its mcd figure looks larger. Compare parts **by eye on the dev board** at the actual flash charge.
+
+> ⚠️ **Forward voltage vs. the window:** with $V_{lo} = 2.7\ \text{V}$, an LED near its 3.0 V max $V_f$ wastes part of each flash. The string's open-circuit voltage (~4.8–5.7 V) leaves room to raise the window (e.g. 2.9–3.5 V) if bench tests call for it. Every part on the bank is rated for that. Leave the hysteresis resistors easy to swap.
 
 #### How bright is a flash?
 
@@ -347,7 +346,7 @@ For $t_{flash} \approx 20\ \text{ms}$ (comfortably inside Bloch's window), with 
 | 100 µF | 124 Ω | 6.0 mA |
 | 220 µF | 56 Ω | 13 mA |
 
-* **MOSFETs:** the gate drive is only 2.7–3.3 V, so use logic-level N-channel parts with $V_{GS(th)} \lesssim 1\ \text{V}$ and $R_{DS(on)}$ specified at 2.5 V. Check $I_{DSS}$ at low $V_{DS}$, because 11 of them leak in parallel.
+* **MOSFETs: Toshiba SSM3K56FS,LF.** The gate drive is only 2.7–3.3 V. This part has $V_{GS(th)}$ 0.4–1.0 V and $R_{DS(on)}$ specified at 1.5, 1.8, 2.5 and 4.5 V. Its 840 mΩ max at 1.5 V is negligible next to the ~124 Ω LED resistor. It comes in SOT-416 / SC-75, 3 pins, which can be hand soldered. Alternate: **Diodes DMG1012T-7** (SOT-523, $V_{GS(th)}$ 0.5–1.0 V, $I_{DSS}$ ≤ 100 nA at 20 V), but check its lead time. Datasheet $I_{DSS}$ is a worst case at 20 V, and 11 parts leak in parallel, so **measure** the real leakage at ~3 V on the dev board (Test 4).
 * **Optional constant current:** replacing $R_{LED}$ with a simple current sink makes every flash the same brightness regardless of the RC tail. Evaluate on the dev board first.
 
 ### Counter twinkle "animation"
@@ -373,11 +372,10 @@ The ornament has to be fully functional with nothing attached, but measurable wh
 | SJ_STR | Closed | Cell string → bank. Open it to I–V trace the string alone. |
 | SJ_LOGIC | Closed | Bank → comparator/counter supply. Open it to measure cap leakage alone. |
 | SJ_TOPO (×n) | 4s | Reconfigure the cells: 4s / 3s / 2s2p |
-| SJ_FACE2 | Open | Enables the back-face string (two-faced option) |
 
 #### Interface header (2 × 6, 1.27 mm)
 
-A keyed (shrouded) 2 × 6, 1.27 mm header, connected to TWNKL-DEV with a short IDC ribbon cable. There's no pogo-pin fixture and no 3D-printed alignment bracket.
+A **right-angle 2 × 6, 1.27 mm male header** (Samtec FTSH-106-02-L-DH) on the ornament's bottom edge, opposite the hanging hole. It plugs **directly** into a vertical **2 × 6, 1.27 mm socket** (Samtec FLE-106 series) on TWNKL-DEV. There's no cable, no pogo pins and no alignment bracket. Plugged in, the ornament stands upright like a card, with its cells facing the room and nothing on the dev board shading them.
 
 | Pin | Signal | Notes |
 |---|---|---|
@@ -394,9 +392,20 @@ A keyed (shrouded) 2 × 6, 1.27 mm header, connected to TWNKL-DEV with a short I
 | 11 | ID | Resistor to GND so the dev board detects which ornament revision is attached |
 | 12 | GND | |
 
-* **Why 2 × 6 and not 2 × 5:** the dev board's SWD programming header is the standard 2 × 5, 1.27 mm Cortex debug connector. Giving the ornament a different pin count means the two cables can't be swapped by mistake. The extra pins become ground guards.
-* **Keyed:** a reversed cable would put the sink and injection lines on the wrong pins, so use a shrouded header and a keyed IDC socket.
-* **Cable:** keep the ribbon short (≤ 15 cm). Ribbon insulation resistance is far above the 10 MΩ sense path, so it doesn't affect the measurement.
+* **Why 2 × 6 and not 2 × 5:** a 2 × 5, 1.27 mm footprint is the standard Cortex debug (SWD) connector. Giving the ornament a different pin count means it can never be mistaken for a debug port. The extra pins become ground guards.
+* **Reverse-insertion safe:** a 2-row header can be plugged in rotated 180°, which maps pin $n \to 13-n$. The pinout is arranged so that every swapped pair is harmless:
+
+| Pair | Signals | What happens if reversed |
+|---|---|---|
+| 1 ↔ 12 | GND ↔ GND | Nothing |
+| 2 ↔ 11 | VCAP_SNS ↔ ID | Buffer reads the ID resistor; the ID pull-up trickles current into the bank (≤ 3.3 V, harmless) |
+| 3 ↔ 10 | GND ↔ CNT_Q0 | Counter output loaded through its 100 kΩ |
+| 4 ↔ 9 | VSTR_SNS ↔ FLASH | Buffer reads FLASH, capture input reads the string. Both high-Z |
+| 5 ↔ 8 | GND ↔ GND | Nothing |
+| 6 ↔ 7 | VSTR_SINK ↔ VCAP_INJ | Sink pulls on the bank, source pushes ≤ 50 µA into the string. Both current-limited |
+
+  The firmware checks the ID reading at connect and reports `REVERSED?` if it looks wrong. Pin 1 is also marked on both silkscreens.
+* **Mating:** in the FTSH series the post length sets the mate (the -02 post is specified to mate with FLE sockets). Confirm the exact FLE suffix with Samtec's mating-height tool before ordering. A generic 1.27 mm male/female pair also works if the post length matches the socket.
 * **Gift ornaments:** leave the header unpopulated. The footprint stays for later measurement.
 
 ---
@@ -413,16 +422,18 @@ A single USB-powered board that measures the ornament without disturbing it. It 
 * **USB device** (CDC serial for logging/commands).
 * **2 × 12-bit ADCs**, a **DAC**, **on-chip op-amps** and **comparators**. Enough analog to run the current sink, the fake-solar source and the LED pulse driver without extra DAC chips.
 * The **NUCLEO-G431KB** board uses the same chip, so firmware can start before the custom PCB arrives.
-* Fit a crystal for USB clocking (the Nucleo uses 24 MHz). Confirm DAC/op-amp pin mapping for the 32-pin package in STM32CubeMX before layout.
+* Confirm DAC/op-amp pin mapping for the 32-pin package in STM32CubeMX before layout.
 
 #### Programming over USB
 
 The STM32G431 has ST's factory **USB DFU bootloader** in system memory, so the board can be flashed over its own USB-C port with STM32CubeProgrammer. No ST-LINK is needed for routine updates.
 
-* **Hardware entry:** a **BOOT0 button** (pull BOOT0/PB8 high) plus a **RESET button**. Hold BOOT0, tap RESET, and the board enumerates as a DFU device. Leave PB8 otherwise unused, because it's shared with BOOT0.
-* **Software entry:** a `bootloader` command in the USB CDC shell that jumps to the system-memory bootloader. Once the first firmware is on, no buttons are needed. Disabling the BOOT0 pin in option bytes does not remove the bootloader; the jump-from-firmware route still works.
-* **Debug:** also fit the standard **2 × 5, 1.27 mm SWD header** (Cortex debug pinout) for breakpoints and first bring-up with an ST-LINK. It's a different size from the ornament's 2 × 6 header on purpose.
-* **USB clock:** keep the crystal (the Nucleo uses 24 MHz) and check AN2606's STM32G431 section for the DFU bootloader's clock and pin requirements before layout.
+* **First program over USB, no ST-LINK needed.** A blank chip with factory option bytes enters the bootloader when BOOT0 is high at reset. So the very first firmware can go in over USB.
+* **Hardware entry:** a **BOOT0 button** (pull BOOT0/PB8 high) plus a **RESET button**. Hold BOOT0, tap RESET, and the board enumerates as a DFU device. Leave PB8 otherwise unused, because it's shared with BOOT0. **Don't** disable the BOOT0 pin in the option bytes: it's the recovery path if firmware ever breaks USB.
+* **Software entry:** a `bootloader` command in the USB CDC shell that jumps to the system-memory bootloader, so day-to-day updates need no buttons.
+* **Keep the bootloader's other interfaces quiet.** The bootloader scans its other interfaces (USART, I²C, SPI, FDCAN) as well as USB, and activity or pull-ups on those pins can make it lock onto the wrong one. Check AN2606's STM32G431 table and keep those pins free of pull-ups during reset.
+* **USB clock:** ST staff state that the G4's DFU bootloader runs USB from the internal HSI48 oscillator, so **no crystal is required**. Keep an unpopulated crystal footprint as cheap insurance.
+* **SWD as pads, not a header:** five unpopulated pads (3V3, GND, SWDIO, SWCLK, NRST) or an unpopulated 2 × 5 footprint. You don't need them to program the board. Solder wires on only if you want breakpoint debugging or need to recover a badly bricked chip.
 
 Firmware outline: USB CDC command shell (`set sink 5uA`, `sweep iv`, `log vcap 1s`, `pulse 3mA 20ms`), streaming CSV to a Python script on the PC for plotting.
 
@@ -482,7 +493,7 @@ $$
 ### Dev LEDs for current pulse amplitude and width testing
 
 * A second DAC channel drives a **constant-current sink** (op-amp + N-MOSFET + 100 Ω sense): 0–30 mA, with the pulse width set by a timer in one-pulse mode (1–200 ms).
-* **Sockets / footprints for 4–6 candidate LEDs** (the [candidates above](#candidates-to-be-tested-on-twnkl-dev) plus SMD options) so they can be compared side by side.
+* **Sockets / footprints for 4–6 candidate LEDs** (the [selected parts](#selected-parts), flat vs. dome, plus any newcomers) so they can be compared side by side.
 * **Perception test mode:** the firmware plays pulses of equal charge ($I \times t$ held constant) at different widths. Use it to confirm Bloch's law in a real living room at night and to settle on the target $Q_{flash}$, which sets $C$.
 * **Judged by eye, on purpose.** There is no photometer on the board. Human eyes are the only thing that will ever judge the ornament, so they are the measuring instrument for LED choice, pulse shape and flash charge.
 
@@ -509,10 +520,10 @@ $$
 
 ### TWNKL-100µ board interface
 
-* **Keyed 2 × 6, 1.27 mm header** on TWNKL-DEV, matching the ornament's header pinout, joined by a short IDC ribbon (see [Interface header](#interface-header-2--6-127-mm)).
+* **Vertical 2 × 6, 1.27 mm socket** on TWNKL-DEV. The ornament's right-angle header plugs straight in (see [Interface header](#interface-header-2--6-127-mm)). Put the socket near a board edge so the standing ornament overhangs nothing.
 * **Grounding:** a single star point. Ornament GND joins the dev board at the analog ground only.
-* **Power-up order:** the firmware keeps the buffer powered whenever the board has USB. Unplug the dev board, not just the cable, before "true standalone" tests.
-* **Guarding:** the VCAP_SNS and VSTR_SNS traces have driven guard traces from the buffer outputs all the way to the header. The header's interleaved GND pins carry that separation through the ribbon.
+* **Power-up order:** the firmware keeps the buffer powered whenever the board has USB. Unplug the ornament from the dev board before "true standalone" tests.
+* **Guarding:** the VCAP_SNS and VSTR_SNS traces have driven guard traces from the buffer outputs all the way to the header. The header's interleaved GND pins carry that separation through the connector.
 * **ID resistor read** at connect, so logs record which ornament revision was measured.
 
 #### Dev board block summary
@@ -528,15 +539,23 @@ flowchart TB
         MCU -->|DAC2 + TIM| LEDDRV[LED pulse driver<br/>0–30 mA, 1–200 ms]
         BUF[fA/pA buffers] -->|ADC| MCU
         MCU -->|TIM capture| FL[FLASH / CNT_Q0 inputs]
-        SWD[2×5 1.27 mm SWD] --- MCU
+        SWD[SWD pads, unpopulated] --- MCU
         BTN[BOOT0 + RESET buttons] --- MCU
     end
-    SINK --- HDR[2×6 1.27 mm header]
+    SINK --- HDR[2×6 1.27 mm socket]
     SRC --- HDR
     BUF --- HDR
     FL --- HDR
-    HDR ---|IDC ribbon| ORN[TWNKL-100µ]
+    HDR ---|direct plug-in| ORN[TWNKL-100µ]
 ```
+
+---
+
+## Future ideas
+
+* **Two-faced ornament:** ornaments spin, so a second 4-cell string on the back face, OR-ed into the bank through low-leakage diodes, would charge from whichever face sees more light. Deferred: Rev A is one-faced.
+* **LFSR "random" twinkle** in place of the fixed 4017 sequence.
+* **TLV3691 + nanopower reference** in place of the MAX9117, to cut standby current by about 0.5 µA.
 
 ---
 
@@ -546,7 +565,7 @@ flowchart TB
 |---|---|---|---|
 | 1 | Single-cell characterisation | One KXOB25, SJ_STR open, I–V sweep at the real tree location (evening + daytime) | $I_{sc}$, $V_{oc}$, relative light map of the room |
 | 2 | String topology | 4s / 3s / 2s2p sweeps | Best topology for a 2.7–3.3 V window |
-| 3 | Shading / rotation | Rotate ornament 0–360°, partly shade one cell | Need for the two-faced option |
+| 3 | Shading / rotation | Rotate ornament 0–360°, partly shade one cell | Placement sensitivity of the one-face design |
 | 4 | Standby current | SJ_STR open, dark box, log $V_{cap}$ overnight | Measured $I_q$ (cap leakage + logic) |
 | 5 | Comparator swap | MAX9117 vs TLV3691 + reference | $I_q$ saving vs threshold stability |
 | 6 | LED selection | Equal-charge pulses on each candidate LED, judged by eye in a dim room | Best LED, minimum visible $Q_{flash}$ |
