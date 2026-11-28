@@ -1,0 +1,98 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\vikra\Documents\SyncedProjects\MerryMicrofarad\TWNKL_PCB\TWNKL-PCB-Circle.PcbDoc
+Date     : 11/28/2026
+Time     : 4:09:14 PM
+
+Processing Rule : Clearance Constraint (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.254mm) (Max=2.032mm) (Preferred=0.508mm) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)
+   Violation between Minimum Solder Mask Sliver Constraint: (0.247mm < 0.254mm) Between Pad C7-1(-0.3mm,9.365mm) on Top Layer And Via (0.9mm,9.4mm) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.247mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.197mm < 0.254mm) Between Pad GND-TP(2.3mm,9.4mm) on Top Layer And Via (0.9mm,9.4mm) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.197mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-1(-3.175mm,-37.85mm) on Multi-Layer And Pad J1-2(-3.175mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-1(-3.175mm,-37.85mm) on Multi-Layer And Pad J1-3(-1.905mm,-37.85mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-10(1.905mm,-36.58mm) on Multi-Layer And Pad J1-12(3.175mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-10(1.905mm,-36.58mm) on Multi-Layer And Pad J1-8(0.635mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-10(1.905mm,-36.58mm) on Multi-Layer And Pad J1-9(1.905mm,-37.85mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-11(3.175mm,-37.85mm) on Multi-Layer And Pad J1-12(3.175mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-11(3.175mm,-37.85mm) on Multi-Layer And Pad J1-9(1.905mm,-37.85mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-2(-3.175mm,-36.58mm) on Multi-Layer And Pad J1-4(-1.905mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-3(-1.905mm,-37.85mm) on Multi-Layer And Pad J1-4(-1.905mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-3(-1.905mm,-37.85mm) on Multi-Layer And Pad J1-5(-0.635mm,-37.85mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-4(-1.905mm,-36.58mm) on Multi-Layer And Pad J1-6(-0.635mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-5(-0.635mm,-37.85mm) on Multi-Layer And Pad J1-6(-0.635mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-5(-0.635mm,-37.85mm) on Multi-Layer And Pad J1-7(0.635mm,-37.85mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-6(-0.635mm,-36.58mm) on Multi-Layer And Pad J1-8(0.635mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-7(0.635mm,-37.85mm) on Multi-Layer And Pad J1-8(0.635mm,-36.58mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.08mm < 0.254mm) Between Pad J1-7(0.635mm,-37.85mm) on Multi-Layer And Pad J1-9(1.905mm,-37.85mm) on Multi-Layer [Top Solder] Mask Sliver [0.08mm] / [Bottom Solder] Mask Sliver [0.08mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q10-1(-28mm,-16.675mm) on Top Layer And Pad Q10-3(-28.5mm,-18.05mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q10-2(-29mm,-16.675mm) on Top Layer And Pad Q10-3(-28.5mm,-18.05mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q1-1(9.7mm,-3mm) on Top Layer And Pad Q1-3(10.2mm,-1.625mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q11-1(32.1mm,-1.2mm) on Top Layer And Pad Q11-3(33.475mm,-1.7mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q11-2(32.1mm,-2.2mm) on Top Layer And Pad Q11-3(33.475mm,-1.7mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q1-2(10.7mm,-3mm) on Top Layer And Pad Q1-3(10.2mm,-1.625mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.092mm < 0.254mm) Between Pad Q1-2(10.7mm,-3mm) on Top Layer And Via (11.2mm,-3.9mm) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.092mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q2-1(-24.6mm,21.1mm) on Top Layer And Pad Q2-3(-25.975mm,21.6mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q2-2(-24.6mm,22.1mm) on Top Layer And Pad Q2-3(-25.975mm,21.6mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q3-1(26.575mm,19mm) on Top Layer And Pad Q3-3(27.95mm,18.5mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q3-2(26.575mm,18mm) on Top Layer And Pad Q3-3(27.95mm,18.5mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q4-1(24.8mm,-20.8mm) on Top Layer And Pad Q4-3(26.175mm,-21.3mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q4-2(24.8mm,-21.8mm) on Top Layer And Pad Q4-3(26.175mm,-21.3mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q5-1(-11.5mm,-30.1mm) on Top Layer And Pad Q5-3(-12mm,-31.475mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q5-2(-12.5mm,-30.1mm) on Top Layer And Pad Q5-3(-12mm,-31.475mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q6-1(9.4mm,-31mm) on Top Layer And Pad Q6-3(8.9mm,-32.375mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q6-2(8.4mm,-31mm) on Top Layer And Pad Q6-3(8.9mm,-32.375mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q7-1(12mm,30mm) on Top Layer And Pad Q7-3(12.5mm,31.375mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q7-2(13mm,30mm) on Top Layer And Pad Q7-3(12.5mm,31.375mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q8-1(-32.2mm,1.4mm) on Top Layer And Pad Q8-3(-33.575mm,1.9mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q8-2(-32.2mm,2.4mm) on Top Layer And Pad Q8-3(-33.575mm,1.9mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q9-1(-9.3mm,30.8mm) on Top Layer And Pad Q9-3(-8.8mm,32.175mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.199mm < 0.254mm) Between Pad Q9-2(-8.3mm,30.8mm) on Top Layer And Pad Q9-3(-8.8mm,32.175mm) on Top Layer [Top Solder] Mask Sliver [0.199mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.13mm < 0.254mm) Between Pad Q9-2(-8.3mm,30.8mm) on Top Layer And Via (-7.9mm,29.8mm) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.13mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.029mm < 0.254mm) Between Pad R1-2(2.6mm,-1.296mm) on Top Layer And Pad R2-2(1.2mm,-2.7mm) on Top Layer [Top Solder] Mask Sliver [0.029mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.052mm < 0.254mm) Between Pad R2-1(-1.792mm,-2.7mm) on Top Layer And Via (-2.7mm,-2.7mm) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.052mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.029mm < 0.254mm) Between Pad R2-2(1.2mm,-2.7mm) on Top Layer And Pad Rf-1(2.6mm,-4.104mm) on Top Layer [Top Solder] Mask Sliver [0.029mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.022mm < 0.254mm) Between Pad R7-1(-12mm,-3.865mm) on Top Layer And Via (-11mm,-3.9mm) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.022mm]
+Rule Violations :46
+
+Processing Rule : Silk To Solder Mask (Clearance=0.1mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+   Violation between Net Antennae: Track (3.614mm,-0.3mm)(4.7mm,-1.386mm) on Top Layer 
+Rule Violations :1
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 47
+Waived Violations : 0
+Time Elapsed        : 00:00:00
