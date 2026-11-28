@@ -1,0 +1,24 @@
+Added Component: Designator=CompOut(TestPoint Surface)
+Added Component: Designator=GND(TestPoint Surface)
+Added Component: Designator=GND(TestPoint Surface)
+Added Component: Designator=Sel0(TestPoint Surface)
+Added Component: Designator=Sel1(TestPoint Surface)
+Added Component: Designator=Vcap(TestPoint Surface)
+Added Component: Designator=Vcells(TestPoint Surface)
+Added Component: Designator=Vlogic(TestPoint Surface)
+Added Pin To Net: NetName=CompareOut Pin=CompOut-TP
+Added Pin To Net: NetName=GND Pin=GND-TP
+Added Pin To Net: NetName=GND Pin=GND-TP
+Added Pin To Net: NetName=LedSelect0 Pin=Sel0-TP
+Added Pin To Net: NetName=LedSelect1 Pin=Sel1-TP
+Added Pin To Net: NetName=Vcap Pin=Vcap-TP
+Added Pin To Net: NetName=Vcells Pin=Vcells-TP
+Added Pin To Net: NetName=Vlogic Pin=Vlogic-TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component CompOut TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component GND TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component GND TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component Sel0 TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component Sel1 TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component Vcap TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component Vcells TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component Vlogic TP

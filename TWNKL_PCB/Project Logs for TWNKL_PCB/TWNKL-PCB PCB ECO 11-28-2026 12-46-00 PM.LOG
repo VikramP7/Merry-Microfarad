@@ -1,0 +1,7 @@
+Removed Member From Class: ClassName=TWNKL_TopLevel Member=R3
+Change Component Designator: OldDesignator=R1 NewDesignator=Rf
+Change Component Designator: OldDesignator=R2 NewDesignator=R1
+Change Component Designator: OldDesignator=R3 NewDesignator=R2
+Change Net Name : Old Net Name=NetR1_1 New Net Name=NetR1_2
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component GND TP
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component Rf 91M

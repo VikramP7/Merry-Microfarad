@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=Vlogic Pin=J1-7
+Added Pin To Net: NetName=Vcap Pin=J1-7
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component GND TP

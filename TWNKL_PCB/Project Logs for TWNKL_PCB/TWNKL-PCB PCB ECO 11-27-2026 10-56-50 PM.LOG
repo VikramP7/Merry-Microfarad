@@ -1,0 +1,210 @@
+Added Component: Designator=C1(0603 Capacitor Generic)
+Added Component: Designator=C2(0603 Capacitor Generic)
+Added Component: Designator=C3(0603 Capacitor Generic)
+Added Component: Designator=C4(0603 Capacitor Generic)
+Added Component: Designator=C5(0603 Capacitor Generic)
+Added Component: Designator=C6(0603 Capacitor Generic)
+Added Component: Designator=C7(0603 Capacitor Generic)
+Added Component: Designator=DS1(LED 0603)
+Added Component: Designator=DS2(LED 0603)
+Added Component: Designator=DS3(LED 0603)
+Added Component: Designator=DS4(LED 0603)
+Added Component: Designator=DS5(LED 0603)
+Added Component: Designator=DS6(LED 0603)
+Added Component: Designator=DS7(LED 0603)
+Added Component: Designator=DS8(LED 0603)
+Added Component: Designator=DS9(LED 0603)
+Added Component: Designator=DS10(LED 0603)
+Added Component: Designator=J1(CON Male 1.27mm 12pos Right 20021112-00012T4LF)
+Added Component: Designator=JP1(SolderBridge)
+Added Component: Designator=JP2(SolderBridge)
+Added Component: Designator=Q1(SSM3K56FS,LF)
+Added Component: Designator=Q2(SSM3K56FS,LF)
+Added Component: Designator=Q3(SSM3K56FS,LF)
+Added Component: Designator=Q4(SSM3K56FS,LF)
+Added Component: Designator=Q5(SSM3K56FS,LF)
+Added Component: Designator=Q6(SSM3K56FS,LF)
+Added Component: Designator=Q7(SSM3K56FS,LF)
+Added Component: Designator=Q8(SSM3K56FS,LF)
+Added Component: Designator=Q9(SSM3K56FS,LF)
+Added Component: Designator=Q10(SSM3K56FS,LF)
+Added Component: Designator=Q11(SSM3K56FS,LF)
+Added Component: Designator=R1(1206 RESISTOR GENERIC)
+Added Component: Designator=R2(1206 RESISTOR GENERIC)
+Added Component: Designator=R3(1206 RESISTOR GENERIC)
+Added Component: Designator=R4(0603 Resistor Generic)
+Added Component: Designator=R5(0603 Resistor Generic)
+Added Component: Designator=R6(0603 Resistor Generic)
+Added Component: Designator=R7(0603 Resistor Generic)
+Added Component: Designator=R8(0603 Resistor Generic)
+Add component: Footprint Not Found PCBComponent_1
+Add component: Footprint Not Found PCBComponent_1
+Add component: Footprint Not Found PCBComponent_1
+Add component: Footprint Not Found PCBComponent_1
+Added Component: Designator=U1(TLV3691IDCKR)
+Added Component: Designator=U2(TPS7A0212PDBVR)
+Added Component: Designator=U3(74HC4017D-Q100J)
+Added Pin To Net: NetName=CompareOut Pin=Q1-1
+Added Pin To Net: NetName=CompareOut Pin=R1-2
+Added Pin To Net: NetName=CompareOut Pin=R5-2
+Added Pin To Net: NetName=CompareOut Pin=U1-4
+Added Pin To Net: NetName=CompareOut Pin=U3-13
+Added Net: Name=CompareOut
+Added Pin To Net: NetName=DumpDrain Pin=Q1-3
+Added Pin To Net: NetName=DumpDrain Pin=Q2-2
+Added Pin To Net: NetName=DumpDrain Pin=Q3-2
+Added Pin To Net: NetName=DumpDrain Pin=Q4-2
+Added Pin To Net: NetName=DumpDrain Pin=Q5-2
+Added Pin To Net: NetName=DumpDrain Pin=Q6-2
+Added Pin To Net: NetName=DumpDrain Pin=Q7-2
+Added Pin To Net: NetName=DumpDrain Pin=Q8-2
+Added Pin To Net: NetName=DumpDrain Pin=Q9-2
+Added Pin To Net: NetName=DumpDrain Pin=Q10-2
+Added Pin To Net: NetName=DumpDrain Pin=Q11-2
+Added Net: Name=DumpDrain
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=GND Pin=J1-1
+Added Pin To Net: NetName=GND Pin=J1-3
+Added Pin To Net: NetName=GND Pin=J1-5
+Added Pin To Net: NetName=GND Pin=J1-8
+Added Pin To Net: NetName=GND Pin=J1-12
+Added Pin To Net: NetName=GND Pin=Q1-2
+Added Pin To Net: NetName=GND Pin=R3-1
+Added Pin To Net: NetName=GND Pin=R6-2
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=GND Pin=U2-2
+Added Pin To Net: NetName=GND Pin=U3-8
+Added Pin To Net: NetName=GND Pin=U3-15
+Added Net: Name=GND
+Added Pin To Net: NetName=LedSelect0 Pin=Q2-1
+Added Pin To Net: NetName=LedSelect0 Pin=R4-2
+Added Pin To Net: NetName=LedSelect0 Pin=U3-3
+Added Net: Name=LedSelect0
+Added Pin To Net: NetName=LedSelect1 Pin=Q7-1
+Added Pin To Net: NetName=LedSelect1 Pin=U3-2
+Added Net: Name=LedSelect1
+Added Pin To Net: NetName=LedSelect2 Pin=Q3-1
+Added Pin To Net: NetName=LedSelect2 Pin=U3-4
+Added Net: Name=LedSelect2
+Added Pin To Net: NetName=LedSelect3 Pin=Q8-1
+Added Pin To Net: NetName=LedSelect3 Pin=U3-7
+Added Net: Name=LedSelect3
+Added Pin To Net: NetName=LedSelect4 Pin=Q4-1
+Added Pin To Net: NetName=LedSelect4 Pin=U3-10
+Added Net: Name=LedSelect4
+Added Pin To Net: NetName=LedSelect5 Pin=Q9-1
+Added Pin To Net: NetName=LedSelect5 Pin=U3-1
+Added Net: Name=LedSelect5
+Added Pin To Net: NetName=LedSelect6 Pin=Q5-1
+Added Pin To Net: NetName=LedSelect6 Pin=U3-5
+Added Net: Name=LedSelect6
+Added Pin To Net: NetName=LedSelect7 Pin=Q10-1
+Added Pin To Net: NetName=LedSelect7 Pin=U3-6
+Added Net: Name=LedSelect7
+Added Pin To Net: NetName=LedSelect8 Pin=Q6-1
+Added Pin To Net: NetName=LedSelect8 Pin=U3-9
+Added Net: Name=LedSelect8
+Added Pin To Net: NetName=LedSelect9 Pin=Q11-1
+Added Pin To Net: NetName=LedSelect9 Pin=U3-11
+Added Net: Name=LedSelect9
+Added Pin To Net: NetName=NetC6_2 Pin=C6-2
+Added Pin To Net: NetName=NetC6_2 Pin=U1-3
+Added Pin To Net: NetName=NetC6_2 Pin=U2-5
+Added Net: Name=NetC6_2
+Added Pin To Net: NetName=NetDS1_1 Pin=DS1-1
+Added Pin To Net: NetName=NetDS1_1 Pin=Q2-3
+Added Net: Name=NetDS1_1
+Added Pin To Net: NetName=NetDS1_2 Pin=DS1-2
+Added Pin To Net: NetName=NetDS1_2 Pin=DS2-2
+Added Pin To Net: NetName=NetDS1_2 Pin=DS3-2
+Added Pin To Net: NetName=NetDS1_2 Pin=DS4-2
+Added Pin To Net: NetName=NetDS1_2 Pin=DS5-2
+Added Pin To Net: NetName=NetDS1_2 Pin=R7-1
+Added Net: Name=NetDS1_2
+Added Pin To Net: NetName=NetDS2_1 Pin=DS2-1
+Added Pin To Net: NetName=NetDS2_1 Pin=Q3-3
+Added Net: Name=NetDS2_1
+Added Pin To Net: NetName=NetDS3_1 Pin=DS3-1
+Added Pin To Net: NetName=NetDS3_1 Pin=Q4-3
+Added Net: Name=NetDS3_1
+Added Pin To Net: NetName=NetDS4_1 Pin=DS4-1
+Added Pin To Net: NetName=NetDS4_1 Pin=Q5-3
+Added Net: Name=NetDS4_1
+Added Pin To Net: NetName=NetDS5_1 Pin=DS5-1
+Added Pin To Net: NetName=NetDS5_1 Pin=Q6-3
+Added Net: Name=NetDS5_1
+Added Pin To Net: NetName=NetDS6_1 Pin=DS6-1
+Added Pin To Net: NetName=NetDS6_1 Pin=Q7-3
+Added Net: Name=NetDS6_1
+Added Pin To Net: NetName=NetDS6_2 Pin=DS6-2
+Added Pin To Net: NetName=NetDS6_2 Pin=DS7-2
+Added Pin To Net: NetName=NetDS6_2 Pin=DS8-2
+Added Pin To Net: NetName=NetDS6_2 Pin=DS9-2
+Added Pin To Net: NetName=NetDS6_2 Pin=DS10-2
+Added Pin To Net: NetName=NetDS6_2 Pin=R8-1
+Added Net: Name=NetDS6_2
+Added Pin To Net: NetName=NetDS7_1 Pin=DS7-1
+Added Pin To Net: NetName=NetDS7_1 Pin=Q8-3
+Added Net: Name=NetDS7_1
+Added Pin To Net: NetName=NetDS8_1 Pin=DS8-1
+Added Pin To Net: NetName=NetDS8_1 Pin=Q9-3
+Added Net: Name=NetDS8_1
+Added Pin To Net: NetName=NetDS9_1 Pin=DS9-1
+Added Pin To Net: NetName=NetDS9_1 Pin=Q10-3
+Added Net: Name=NetDS9_1
+Added Pin To Net: NetName=NetDS10_1 Pin=DS10-1
+Added Pin To Net: NetName=NetDS10_1 Pin=Q11-3
+Added Net: Name=NetDS10_1
+Added Pin To Net: NetName=NetJ1_9 Pin=J1-9
+Added Pin To Net: NetName=NetJ1_9 Pin=R5-1
+Added Net: Name=NetJ1_9
+Added Pin To Net: NetName=NetJ1_10 Pin=J1-10
+Added Pin To Net: NetName=NetJ1_10 Pin=R4-1
+Added Net: Name=NetJ1_10
+Added Pin To Net: NetName=NetJ1_11 Pin=J1-11
+Added Pin To Net: NetName=NetJ1_11 Pin=R6-1
+Added Net: Name=NetJ1_11
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=R2-2
+Added Pin To Net: NetName=NetR1_1 Pin=R3-2
+Added Pin To Net: NetName=NetR1_1 Pin=U1-1
+Added Net: Name=NetR1_1
+Added Net: Name=NetSC1_1
+Added Net: Name=NetSC2_1
+Added Net: Name=NetSC3_1
+Added Pin To Net: NetName=Vcap Pin=C2-2
+Added Pin To Net: NetName=Vcap Pin=C3-2
+Added Pin To Net: NetName=Vcap Pin=C4-2
+Added Pin To Net: NetName=Vcap Pin=C5-2
+Added Pin To Net: NetName=Vcap Pin=J1-2
+Added Pin To Net: NetName=Vcap Pin=JP1-1
+Added Pin To Net: NetName=Vcap Pin=JP2-2
+Added Pin To Net: NetName=Vcap Pin=R7-2
+Added Pin To Net: NetName=Vcap Pin=R8-2
+Added Net: Name=Vcap
+Added Pin To Net: NetName=Vcells Pin=J1-4
+Added Pin To Net: NetName=Vcells Pin=J1-6
+Added Pin To Net: NetName=Vcells Pin=JP1-2
+Added Net: Name=Vcells
+Added Pin To Net: NetName=Vlogic Pin=C1-2
+Added Pin To Net: NetName=Vlogic Pin=C7-2
+Added Pin To Net: NetName=Vlogic Pin=J1-7
+Added Pin To Net: NetName=Vlogic Pin=JP2-1
+Added Pin To Net: NetName=Vlogic Pin=R2-1
+Added Pin To Net: NetName=Vlogic Pin=U1-5
+Added Pin To Net: NetName=Vlogic Pin=U2-1
+Added Pin To Net: NetName=Vlogic Pin=U2-3
+Added Pin To Net: NetName=Vlogic Pin=U3-14
+Added Pin To Net: NetName=Vlogic Pin=U3-16
+Added Net: Name=Vlogic
+Added Class: Name=TWNKL_TopLevel
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_3

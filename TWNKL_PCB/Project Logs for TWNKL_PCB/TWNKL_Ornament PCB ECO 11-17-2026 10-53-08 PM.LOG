@@ -1,0 +1,70 @@
+Added Component: Designator=C?(0603 Capacitor Generic)
+Added Component: Designator=C?(0603 Capacitor Generic)
+Added Component: Designator=C?(0603 Capacitor Generic)
+Added Component: Designator=C?(0603 Capacitor Generic)
+Added Component: Designator=Q?(SSM3K56FS,LF)
+Added Component: Designator=Q?(SSM3K56FS,LF)
+Added Component: Designator=Q?(SSM3K56FS,LF)
+Added Component: Designator=R?(0603 Resistor Generic)
+Added Component: Designator=R?(0603 Resistor Generic)
+Added Component: Designator=R?(0603 Resistor Generic)
+Add component: Footprint Not Found PCBComponent_1
+Add component: Footprint Not Found PCBComponent_1
+Add component: Footprint Not Found PCBComponent_1
+Add component: Footprint Not Found PCBComponent_1
+Added Component: Designator=U?(74HC4017D-Q100J)
+Added Component: Designator=U?(MAX9117EXK+T)
+Added Pin To Net: NetName=CompareOut Pin=Q?-1
+Added Pin To Net: NetName=CompareOut Pin=U?-1
+Added Pin To Net: NetName=CompareOut Pin=U?-13
+Added Net: Name=CompareOut
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=Q?-2
+Added Pin To Net: NetName=GND Pin=R?-1
+Added Pin To Net: NetName=GND Pin=U?-2
+Added Pin To Net: NetName=GND Pin=U?-8
+Added Net: Name=GND
+Added Pin To Net: NetName=LedSelect0 Pin=U?-3
+Added Net: Name=LedSelect0
+Added Pin To Net: NetName=LedSelect1 Pin=U?-2
+Added Net: Name=LedSelect1
+Added Pin To Net: NetName=LedSelect2 Pin=U?-4
+Added Net: Name=LedSelect2
+Added Pin To Net: NetName=LedSelect3 Pin=U?-7
+Added Net: Name=LedSelect3
+Added Pin To Net: NetName=LedSelect4 Pin=U?-10
+Added Net: Name=LedSelect4
+Added Pin To Net: NetName=LedSelect5 Pin=U?-1
+Added Net: Name=LedSelect5
+Added Pin To Net: NetName=LedSelect6 Pin=U?-5
+Added Net: Name=LedSelect6
+Added Pin To Net: NetName=LedSelect7 Pin=U?-6
+Added Net: Name=LedSelect7
+Added Pin To Net: NetName=LedSelect8 Pin=U?-9
+Added Net: Name=LedSelect8
+Added Pin To Net: NetName=LedSelect9 Pin=U?-11
+Added Net: Name=LedSelect9
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=R?-2
+Added Pin To Net: NetName=NetR?_1 Pin=R?-2
+Added Pin To Net: NetName=NetR?_1 Pin=U?-3
+Added Net: Name=NetR?_1
+Added Net: Name=NetSC?_1
+Add Net: Net with name "NetSC?_1" already exists
+Add Net: Net with name "NetSC?_1" already exists
+Added Pin To Net: NetName=Vcap Pin=C?-2
+Added Pin To Net: NetName=Vcap Pin=C?-2
+Added Pin To Net: NetName=Vcap Pin=C?-2
+Added Pin To Net: NetName=Vcap Pin=C?-2
+Added Pin To Net: NetName=Vcap Pin=R?-1
+Added Pin To Net: NetName=Vcap Pin=R?-2
+Added Pin To Net: NetName=Vcap Pin=U?-5
+Added Pin To Net: NetName=Vcap Pin=U?-14
+Added Pin To Net: NetName=Vcap Pin=U?-16
+Added Net: Name=Vcap
+Added Class: Name=TWNKL_TopLevel
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
