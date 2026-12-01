@@ -1,9 +1,9 @@
 Protel Design System Design Rule Check
 PCB File : C:\Users\vikra\Documents\SyncedProjects\MerryMicrofarad\TWNKL_PCB\TWNKL-PCB-Circle.PcbDoc
-Date     : 11/29/2026
-Time     : 2:50:12 PM
+Date     : 11/30/2026
+Time     : 11:12:15 PM
 
-Processing Rule : Clearance Constraint (Gap=0.254mm) (All),(All)
+Processing Rule : Clearance Constraint (Gap=10mil) (All),(All)
 Rule Violations :0
 
 Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
@@ -15,40 +15,71 @@ Rule Violations :0
 Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
 Rule Violations :0
 
-Processing Rule : Width Constraint (Min=0.254mm) (Max=2.032mm) (Preferred=0.508mm) (All)
+Processing Rule : Width Constraint (Min=10mil) (Max=80mil) (Preferred=20mil) (All)
 Rule Violations :0
 
 Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
 Rule Violations :0
 
-Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
 Rule Violations :0
 
-Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
 Rule Violations :0
 
-Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
 Rule Violations :0
 
-Processing Rule : Minimum Solder Mask Sliver (Gap=0.2mm) (All),(All)
-   Violation between Minimum Solder Mask Sliver Constraint: (0.029mm < 0.2mm) Between Pad R1-2(2.6mm,-1.296mm) on Top Layer And Pad R2-2(1.2mm,-2.7mm) on Top Layer [Top Solder] Mask Sliver [0.029mm]
-   Violation between Minimum Solder Mask Sliver Constraint: (0.029mm < 0.2mm) Between Pad R2-2(1.2mm,-2.7mm) on Top Layer And Pad Rf-1(2.6mm,-4.104mm) on Top Layer [Top Solder] Mask Sliver [0.029mm]
-Rule Violations :2
+Processing Rule : Minimum Solder Mask Sliver (Gap=7.874mil) (All),(All)
+   Violation between Minimum Solder Mask Sliver Constraint: (7.509mil < 7.874mil) Between Pad DS5-1(396.03mil,-1320.363mil) on Top Layer And Pad Q6-3(347mil,-1301mil) on Top Layer [Top Solder] Mask Sliver [7.509mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (1.153mil < 7.874mil) Between Pad R1-2(102.362mil,-51.016mil) on Top Layer And Pad R2-2(47.244mil,-106.299mil) on Top Layer [Top Solder] Mask Sliver [1.153mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (1.153mil < 7.874mil) Between Pad R2-2(47.244mil,-106.299mil) on Top Layer And Pad Rf-1(102.362mil,-161.583mil) on Top Layer [Top Solder] Mask Sliver [1.153mil]
+Rule Violations :3
 
-Processing Rule : Silk To Solder Mask (Clearance=0.1mm) (IsPad),(All)
+Processing Rule : Silk To Solder Mask (Clearance=3.937mil) (IsPad),(All)
 Rule Violations :0
 
-Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
-Rule Violations :0
+Processing Rule : Silk to Silk (Clearance=10mil) (All),(All)
+   Violation between Silk To Silk Clearance Constraint: (6.853mil < 10mil) Between Text "a" (1.433mil,-1178.796mil) on Bottom Overlay And Text "n" (-89.523mil,-1177.303mil) on Bottom Overlay Silk Text to Silk Clearance [6.853mil]
+   Violation between Silk To Silk Clearance Constraint: (6.658mil < 10mil) Between Text "a" (-375.888mil,1353.72mil) on Bottom Overlay And Text "n" (-287.871mil,1376.762mil) on Bottom Overlay Silk Text to Silk Clearance [6.658mil]
+   Violation between Silk To Silk Clearance Constraint: (6.615mil < 10mil) Between Text "d" (-1112.754mil,-777.993mil) on Bottom Overlay And Text "n" (-1163.738mil,-702.64mil) on Bottom Overlay Silk Text to Silk Clearance [6.615mil]
+   Violation between Silk To Silk Clearance Constraint: (6.77mil < 10mil) Between Text "d" (-952.994mil,-731.636mil) on Bottom Overlay And Text "n" (-1007.134mil,-658.531mil) on Bottom Overlay Silk Text to Silk Clearance [6.77mil]
+   Violation between Silk To Silk Clearance Constraint: (5.01mil < 10mil) Between Text "e" (-1048mil,242mil) on Bottom Overlay And Text "m" (-1008.093mil,361.487mil) on Bottom Overlay Silk Text to Silk Clearance [5.01mil]
+   Violation between Silk To Silk Clearance Constraint: (0.526mil < 10mil) Between Text "e" (212mil,-1154mil) on Bottom Overlay And Text "m" (92.233mil,-1173.27mil) on Bottom Overlay Silk Text to Silk Clearance [0.526mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 10mil) Between Text "e" (-573mil,1277mil) on Bottom Overlay And Text "m" (-462.228mil,1325.028mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (6.664mil < 10mil) Between Text "e" (-864.486mil,-591.751mil) on Bottom Overlay And Text "n" (-914.364mil,-515.691mil) on Bottom Overlay Silk Text to Silk Clearance [6.664mil]
+   Violation between Silk To Silk Clearance Constraint: (8.752mil < 10mil) Between Text "e" (913mil,358mil) on Bottom Overlay And Text "m" (950.534mil,233.957mil) on Bottom Overlay Silk Text to Silk Clearance [8.752mil]
+   Violation between Silk To Silk Clearance Constraint: (3.605mil < 10mil) Between Text "K" (1103mil,913mil) on Bottom Overlay And Text "L" (1027mil,998mil) on Bottom Overlay Silk Text to Silk Clearance [3.605mil]
+   Violation between Silk To Silk Clearance Constraint: (2.082mil < 10mil) Between Text "K" (1103mil,913mil) on Bottom Overlay And Text "N" (1170mil,824mil) on Bottom Overlay Silk Text to Silk Clearance [2.082mil]
+   Violation between Silk To Silk Clearance Constraint: (1.522mil < 10mil) Between Text "K" (-468mil,-341mil) on Bottom Overlay And Text "L" (-396mil,-422mil) on Bottom Overlay Silk Text to Silk Clearance [1.522mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 10mil) Between Text "K" (-468mil,-341mil) on Bottom Overlay And Text "N" (-527.44mil,-255.441mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 10mil) Between Text "K" (689mil,875mil) on Bottom Overlay And Text "L" (604mil,940mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (6.221mil < 10mil) Between Text "K" (689mil,875mil) on Bottom Overlay And Text "N" (776.733mil,807.12mil) on Bottom Overlay Silk Text to Silk Clearance [6.221mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 10mil) Between Text "K" (75mil,944mil) on Bottom Overlay And Text "L" (-25mil,944mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (8.146mil < 10mil) Between Text "K" (75mil,944mil) on Bottom Overlay And Text "N" (187.474mil,932.312mil) on Bottom Overlay Silk Text to Silk Clearance [8.146mil]
+   Violation between Silk To Silk Clearance Constraint: (8.551mil < 10mil) Between Text "l" (1065.114mil,-763.657mil) on Bottom Overlay And Text "u" (1010.937mil,-836.745mil) on Bottom Overlay Silk Text to Silk Clearance [8.551mil]
+   Violation between Silk To Silk Clearance Constraint: (8.663mil < 10mil) Between Text "l" (980.223mil,-608.529mil) on Bottom Overlay And Text "u" (930.86mil,-684.936mil) on Bottom Overlay Silk Text to Silk Clearance [8.663mil]
+   Violation between Silk To Silk Clearance Constraint: (7.364mil < 10mil) Between Text "N" (1170mil,824mil) on Bottom Overlay And Text "W" (1235mil,721mil) on Bottom Overlay Silk Text to Silk Clearance [7.364mil]
+   Violation between Silk To Silk Clearance Constraint: (5.323mil < 10mil) Between Text "N" (776.733mil,807.12mil) on Bottom Overlay And Text "W" (855mil,724mil) on Bottom Overlay Silk Text to Silk Clearance [5.323mil]
+   Violation between Silk To Silk Clearance Constraint: (9.656mil < 10mil) Between Text "n" (-914.364mil,-515.691mil) on Bottom Overlay And Text "o" (-947mil,-458mil) on Bottom Overlay Silk Text to Silk Clearance [9.656mil]
+   Violation between Silk To Silk Clearance Constraint: (9.422mil < 10mil) Between Text "o" (-364mil,-796mil) on Bottom Overlay And Text "W" (-470.418mil,-746.538mil) on Bottom Overlay Silk Text to Silk Clearance [9.422mil]
+   Violation between Silk To Silk Clearance Constraint: (6.962mil < 10mil) Between Text "T" (1284mil,645mil) on Bottom Overlay And Text "W" (1235mil,721mil) on Bottom Overlay Silk Text to Silk Clearance [6.963mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 10mil) Between Text "T" (378mil,875mil) on Bottom Overlay And Text "W" (301mil,906mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 10mil) Between Text "T" (-595mil,-67mil) on Bottom Overlay And Text "W" (-577mil,-145mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 10mil) Between Text "T" (904mil,670mil) on Bottom Overlay And Text "W" (855mil,724mil) on Bottom Overlay Silk Text to Silk Clearance [0mil]
+Rule Violations :27
 
-Processing Rule : Net Antennae (Tolerance=0mm) (All)
-   Violation between Net Antennae: Track (3.614mm,-0.3mm)(4.7mm,-1.386mm) on Top Layer 
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+   Violation between Net Antennae: Track (142.296mil,-11.811mil)(185.039mil,-54.554mil) on Top Layer 
 Rule Violations :1
 
-Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Processing Rule : Board Clearance Constraint (Gap=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
 Rule Violations :0
 
 
-Violations Detected : 3
+Violations Detected : 31
 Waived Violations : 0
 Time Elapsed        : 00:00:00
