@@ -1,0 +1,5 @@
+Change Component Footprint: Designator=C2 Old Footprint=0603 CAPACITOR GENERIC New Footprint=1206 CAPACITOR GENERIC
+Change Component Footprint: Designator=C3 Old Footprint=0603 CAPACITOR GENERIC New Footprint=1206 CAPACITOR GENERIC
+Change Component Footprint: Designator=C4 Old Footprint=0603 CAPACITOR GENERIC New Footprint=1206 CAPACITOR GENERIC
+Change Component Footprint: Designator=C5 Old Footprint=0603 CAPACITOR GENERIC New Footprint=1206 CAPACITOR GENERIC
+Added Member To Class: ClassName=TWNKL_TopLevel Member=Component GND TP
